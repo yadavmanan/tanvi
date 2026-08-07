@@ -1,0 +1,15 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--ink-100);
+}
+
+.badge-default { background: var(--white); color: var(--ink-700); }
+.badge-accent { background: var(--gold-050); color: var(--gold-600); border-color: rgba(168,130,63,.24); }
+.badge-success { background: var(--white); color: var(--success); }
+.badge-warn { background: var(--white); color: var(--warn); }

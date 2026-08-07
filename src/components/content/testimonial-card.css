@@ -1,0 +1,61 @@
+.testimonial-card {
+  background: var(--white);
+  border-radius: var(--r-md);
+  border: 1px solid var(--ink-100);
+  padding: var(--sp-6);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  height: 100%;
+}
+.testimonial-card-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+.testimonial-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gold-050);
+  color: var(--gold-600);
+  border: 1px solid rgba(168,130,63,.24);
+  font-size: var(--fs-xs);
+  font-weight: 900;
+}
+.testimonial-card blockquote {
+  margin: 0;
+  font-size: var(--fs-body);
+  line-height: 1.65;
+  color: var(--ink-900);
+  font-style: normal;
+}
+.testimonial-card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-style: normal;
+  margin-top: auto;
+}
+.testimonial-card figcaption strong {
+  color: var(--navy-900);
+  font-size: var(--fs-sm);
+}
+.testimonial-treatment {
+  width: fit-content;
+  border-radius: var(--r-pill);
+  background: var(--color-accent-brass-soft);
+  padding: 4px 8px;
+  font-size: var(--fs-xs);
+  color: var(--gold-600);
+  font-weight: 800;
+}
+.testimonial-card .badge {
+  align-self: flex-start;
+  margin-top: 4px;
+}

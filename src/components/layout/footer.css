@@ -1,0 +1,212 @@
+.site-footer {
+  background: var(--navy-900);
+  color: var(--navy-100);
+  padding: var(--sp-7) 0 var(--sp-5);
+  margin-top: var(--sp-6);
+}
+.footer-topline {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--sp-5);
+  align-items: end;
+  padding-bottom: var(--sp-5);
+  border-bottom: 1px solid rgba(255,255,255,.1);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--sp-5);
+  padding-top: var(--sp-5);
+}
+.footer-column {
+  min-width: 0;
+}
+.site-footer h4 {
+  color: rgba(255,255,255,.92);
+  font-size: var(--fs-xs);
+  font-family: var(--font-body);
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: var(--sp-2);
+}
+.site-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.site-footer a {
+  color: rgba(255,255,255,.72);
+  text-decoration: none;
+  font-size: 0.86rem;
+}
+.site-footer a:hover {
+  color: var(--gold-200);
+}
+.footer-brand {
+  font-family: var(--font-display);
+  font-weight: 500;
+  color: var(--white);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+}
+.footer-tagline {
+  font-size: 0.92rem;
+  color: rgba(255,255,255,.68);
+  margin: 6px 0 0;
+  max-width: 54ch;
+}
+.footer-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.footer-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 0 12px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: var(--r-sm);
+  background: rgba(255,255,255,.06);
+  color: rgba(255,255,255,.86);
+  font-weight: 700;
+}
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: var(--r-sm);
+  color: rgba(255,255,255,.74);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+.footer-social a:hover { text-decoration: none; border-color: rgba(239,228,204,.38); }
+.footer-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: var(--sp-2);
+}
+.site-footer p {
+  font-size: 0.86rem;
+  color: rgba(255,255,255,.64);
+  margin: 0 0 7px;
+}
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.1);
+  margin-top: var(--sp-5);
+  padding-top: var(--sp-4);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: var(--sp-4);
+  align-items: center;
+}
+.footer-disclaimer {
+  font-size: 0.74rem;
+  color: rgba(255,255,255,.46);
+  text-align: right;
+  justify-self: end;
+  margin: 0;
+}
+@media (max-width: 900px) {
+  .footer-topline {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .footer-actions {
+    justify-content: flex-start;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-disclaimer {
+    text-align: left;
+    justify-self: start;
+  }
+}
+@media (max-width: 767px) {
+  .site-footer {
+    padding: var(--sp-6) 0 calc(var(--sp-5) + 56px);
+  }
+
+  .site-footer h4 {
+    font-size: 0.68rem;
+    margin-bottom: var(--sp-2);
+  }
+
+  .site-footer a,
+  .site-footer p,
+  .footer-tagline {
+    font-size: 0.75rem;
+    line-height: 1.45;
+  }
+
+  .footer-topline {
+    gap: var(--sp-3);
+    padding-bottom: var(--sp-4);
+  }
+
+  .footer-brand {
+    font-size: 1.18rem;
+  }
+
+  .footer-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    gap: 7px;
+  }
+
+  .footer-actions a {
+    min-height: 36px;
+    padding: 0 8px;
+    font-size: 0.7rem;
+    gap: 5px;
+  }
+
+  .footer-grid {
+    gap: var(--sp-4) var(--sp-3);
+    padding-top: var(--sp-4);
+  }
+
+  .footer-legal-column {
+    grid-column: 1 / -1;
+  }
+
+  .footer-legal-column ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-bottom {
+    margin-top: var(--sp-5);
+    padding-top: var(--sp-4);
+    gap: var(--sp-3);
+  }
+
+  .footer-social a {
+    width: 28px;
+    height: 28px;
+  }
+}

@@ -1,0 +1,26 @@
+.mobile-action-bar {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  z-index: 60;
+  display: block;
+}
+@media (min-width: 768px) {
+  .mobile-action-bar { display: none; }
+}
+.mab-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 56px;
+  border-radius: 14px;
+  background: var(--navy-900);
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  box-shadow: 0 18px 40px rgba(16,28,61,.22);
+}

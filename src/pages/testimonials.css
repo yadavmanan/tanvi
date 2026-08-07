@@ -1,0 +1,8 @@
+.testimonial-list-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-5);
+}
+@media (min-width: 768px) {
+  .testimonial-list-grid { grid-template-columns: repeat(2, 1fr); }
+}

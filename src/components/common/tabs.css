@@ -1,0 +1,31 @@
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1px;
+  background: var(--ink-100);
+  border: 1px solid var(--ink-100);
+  border-radius: var(--r-sm);
+  padding: 2px;
+  margin-bottom: var(--sp-6);
+  width: fit-content;
+  max-width: 100%;
+}
+
+.tab-btn {
+  padding: 9px 16px;
+  border-radius: calc(var(--r-sm) - 2px);
+  border: 1px solid transparent;
+  background: var(--white);
+  color: var(--ink-700);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  cursor: pointer;
+  min-height: 44px;
+  transition: background var(--dur-base), color var(--dur-base);
+}
+
+.tab-btn-active {
+  background: var(--navy-900);
+  border-color: var(--navy-900);
+  color: var(--white);
+}

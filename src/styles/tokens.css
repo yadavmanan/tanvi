@@ -1,0 +1,131 @@
+:root {
+  /* Brand */
+  --color-ink-900: #12172B;
+  --color-ink-700: #2B3350;
+  --color-ink-500: #5B6280;
+  --color-surface-base: #FBF9F4;
+  --color-surface-raised: #FFFFFF;
+  --color-surface-muted: #F1EDE3;
+  --color-brand-deep: #0F1B3C;
+  --color-accent-brass: #A8823F;
+  --color-accent-brass-soft: #EFE4CC;
+  --color-success: #3E7D5C;
+  --color-border: #E4DFD3;
+
+  --navy-900: var(--color-brand-deep);
+  --navy-800: #142348;
+  --navy-700: #1E2E58;
+  --navy-600: #2D3F70;
+  --navy-500: #405381;
+  --navy-100: #E8EAF0;
+  --navy-050: #F6F4EE;
+
+  --gold-600: #8E6F37;
+  --gold-500: var(--color-accent-brass);
+  --gold-200: var(--color-accent-brass-soft);
+  --gold-050: #F8F1E4;
+
+  /* Dental track */
+  --clinical-600: #0E7C8C;
+  --clinical-500: #12A0B4;
+  --clinical-200: #A5E2EB;
+  --clinical-050: #F2FAFB;
+
+  /* Aesthetic track */
+  --rose-600: #A8546A;
+  --rose-500: #C97288;
+  --rose-200: #EEC7D1;
+  --rose-050: #FCF6F8;
+
+  /* Neutrals */
+  --ink-900: var(--color-ink-900);
+  --ink-700: var(--color-ink-700);
+  --ink-500: var(--color-ink-500);
+  --ink-300: #B9BECA;
+  --ink-100: var(--color-border);
+  --ink-050: var(--color-surface-base);
+  --white: var(--color-surface-raised);
+
+  /* Semantic */
+  --success: var(--color-success);
+  --warn: #B4690E;
+  --error: #B3261E;
+  --focus: #12A0B4;
+
+  /* Default accent (overridden by data-track scopes) */
+  --accent: var(--clinical-500);
+  --accent-soft: var(--clinical-050);
+  --accent-dark: var(--clinical-600);
+
+  /* Typography */
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-body: 'Satoshi', 'Aptos', 'Segoe UI', system-ui, sans-serif;
+
+  --fs-display: clamp(2.5rem, 1.72rem + 3.4vw, 4rem);
+  --fs-h1: clamp(1.875rem, 1.5rem + 1.9vw, 3rem);
+  --fs-h2: clamp(1.5rem, 1.3rem + 1.0vw, 2.25rem);
+  --fs-h3: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --fs-h4: 1.125rem;
+  --fs-body-lg: 1.125rem;
+  --fs-body: 1rem;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.75rem;
+
+  /* Spacing */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+  --sp-9: 6rem;
+  --sp-10: 8rem;
+
+  --section-y: clamp(4rem, 2.8rem + 4.5vw, 8rem);
+  --container: 1180px;
+  --container-narrow: 760px;
+  --gutter: clamp(1rem, 0.5rem + 2vw, 2rem);
+
+  /* Radius */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+
+  /* Elevation */
+  --sh-1: 0 1px 2px rgba(11,20,55,.04), 0 8px 24px rgba(11,20,55,.05);
+  --sh-2: 0 18px 48px rgba(11,20,55,.10);
+  --sh-focus: 0 0 0 3px rgba(18,160,180,.45);
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+  --ease-out: cubic-bezier(.16,1,.3,1);
+  --ease-in-out: cubic-bezier(.65,0,.35,1);
+
+  /* Breakpoints (reference only, used in JS/media queries) */
+  --bp-sm: 480px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1536px;
+}
+
+[data-track="dental"] {
+  --accent: var(--clinical-500);
+  --accent-soft: var(--clinical-050);
+  --accent-dark: var(--clinical-600);
+}
+
+[data-track="skin"],
+[data-track="laser"],
+[data-track="hair"],
+[data-track="wellness"],
+[data-track="aesthetic"] {
+  --accent: var(--rose-500);
+  --accent-soft: var(--rose-050);
+  --accent-dark: var(--rose-600);
+}
